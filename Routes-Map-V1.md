@@ -2,11 +2,11 @@ This document plans the current plan for the routing and pages for project Red H
 
 > \auth\
 
->> \\[username]\home   --> will show analytics that are shared between all apps
+>> \\[username]\\home   --> will show analytics that are shared between all apps
 
->> \\[username]\[appname]  --> app-specific analytics
+>> \\[username]\\[appname]  --> app-specific analytics
 
->> \\[username]\[addApp]
+>> \\[username]\\[addApp]
 
 
 
